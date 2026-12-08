@@ -22,3 +22,17 @@ class Main{
         sc.close();
     }
 }
+
+3.float 
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        float a=sc.nextFloat();
+        System.out.printf("%f",a); output:-ip 486.25 => 486.000000
+		System.out.printf("%.2f",a); output:- ip 995.1235 => 995.12
+		System.out.println(a); output:- ip 145 => 145.0
+        sc.close();
+    }
+}
