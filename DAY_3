@@ -262,7 +262,6 @@ public class Main
             if(c==m){
                 count+=1;
             }
-            u=u*10 + c;
             h=h/10;
         }
 		System.out.println(count);
