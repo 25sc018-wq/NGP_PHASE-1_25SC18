@@ -202,6 +202,84 @@ public class Main
 	}
 }
 
+10 SUM OF THE DIGITS IN A NUMBER
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int h = sc.nextInt();
+        int c;
+        int u=0;
+        while(h!=0){
+            c = h%10;
+            u+=c;
+            h=h/10;
+        }
+		System.out.println(u);
+		sc.close();
+	}
+}
+
+
+11 REVERSE OF THE GIVEN NUMBER
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int h = sc.nextInt();
+        int c;
+        int u=0;
+        while(h!=0){
+            c = h%10;
+            u=u*10 + c;
+            h=h/10;
+        }
+		System.out.println(u);
+		sc.close();
+	}
+}
+
+12 OCCURENCE OF A SPECIFIC NUMBER
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int h = sc.nextInt();
+        int c;
+        int m=sc.nextInt();
+        int u=0;
+        int count=0;
+        while(h!=0){
+            c = h%10;
+            if(c==m){
+                count+=1;
+            }
+            u=u*10 + c;
+            h=h/10;
+        }
+		System.out.println(count);
+		sc.close();
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
 
 
 
