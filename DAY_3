@@ -161,9 +161,27 @@ public class Main
 }
 
 
+8 GETTNG THE INPUT VALUE FOR MULTUPLYING THE TWO NUMBER GETIING ONE NUMBER FOR RANGE AND OTHER FOR CONSTENT MULTIPLICATION
+ MLITPLY THE NUMBE WITHOUT USING THE OPERATOR "*"
 
 
-
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int h = sc.nextInt();
+		int a= sc.nextInt();
+		for(int i = 1;i<=h;i++){
+		    int y=0;
+		    for(int j=1;j<=i;j++){
+		        y=y+a;
+		    }
+		       System.out.println(i + " " +"* "+ a+" = "+y);
+		}
+		sc.close();
+	}
+}
 
 
 
