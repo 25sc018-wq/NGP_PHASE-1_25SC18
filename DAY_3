@@ -7,7 +7,7 @@ public class Main
 	public static void main(String[] args) {
 		Scanner sc =new Scanner(System.in);
 		int h = sc.nextInt();
-		int s = sc.nextInt();
+		int s = sc.nextInt(); 
 		int m = sc.nextInt();
 		if(h>=0 && m>=0 && s>= 00 && h<=23 && m<=59 && s<=59){
 		    System.out.println(h + " " + m + " " + s + " VAILD");
