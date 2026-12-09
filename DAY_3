@@ -127,8 +127,38 @@ public class Main
 }
 
 
+6 FACTORIAL OF THE GIVEN NUMBER
 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int h = sc.nextInt();
+        int fact = 1;
+		for(int i = 1;i<=h;i++){
+		    fact*=i;
+		}
+		System.out.println(fact);
+		sc.close();
+	}
+}
 
+7 GETTNG THE INPUT VALUE FOR MULTUPLYING THE TWO NUMBER GETIING ONE NUMBER FOR RANGE AND OTHER FOR CONSTENT MULTIPLICATION
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int h = sc.nextInt();
+		int a= sc.nextInt();
+		for(int i = 1;i<=h;i++){
+		    System.out.println(i + " " +"* "+ a+" = "+i*a);
+		}
+		sc.close();
+	}
+}
 
 
 
