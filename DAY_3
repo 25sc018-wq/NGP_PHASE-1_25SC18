@@ -54,6 +54,42 @@ public class Main
 }
 
 
+3 CALCULATOR PROGRAM
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int h = sc.nextInt();
+		int f = sc.nextInt();
+		char a= sc.next().charAt(0);
+		switch(a){
+		    case '+':
+		        System.out.println(h+f);
+		        break;
+            case '-':
+                System.out.println(h-f);
+                break;
+            case '*':
+                System.out.println(h*f);
+                break;
+            case '/':
+                System.out.println(h/f);
+                break;
+            case '%':
+                System.out.println(h%f);
+                break;
+			case '^':
+                System.out.println(Math.pow(h,f));
+                break;
+            default:
+                System.out.println("INVALID CHOICE");
+                break;
+		  
+		}
+	}
+}
 
 
 
