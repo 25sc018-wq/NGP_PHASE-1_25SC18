@@ -109,6 +109,22 @@ public class Main
 }
 
 
+5 FINDING THE FACTORS FOR THE GIVEN NUMBER
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc =new Scanner(System.in);
+		int h = sc.nextInt();
+		for(int i =1;i<=h;i++){
+		    if(h%i==0){
+		        System.out.println(i);
+		    }
+		}
+		sc.close();
+	}
+}
 
 
 
