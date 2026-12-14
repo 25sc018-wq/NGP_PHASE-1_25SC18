@@ -157,11 +157,106 @@ OP
 HELLO
 OLLEH
 
+6 RO PRINT THE UNIQUE ELEMENTS WITHOUT USING THE BUILT IN FUNCTION
+
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String d =sc.nextLine();
+		int arr[]=new int [256];
+		for(char ch:d.toCharArray()){
+		    arr[ch]++;
+		}
+		for(int i=0;i<256;i++){
+		    if(arr[i]==1){
+		        System.out.print((char)(i));
+		    }
+		}
+	}
+}
 
 
+OP
+
+bbolltte
+
+eo
+
+7 PRINTING THE DUPLICATE ELEMENTS AND ELEMENST OCCURING ONCE 
+
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String d =sc.nextLine();
+		int arr[]=new int [256];
+		for(char ch:d.toCharArray()){
+		    arr[ch]++;
+		}
+		for(int i=0;i<256;i++){
+		    if(arr[i]>=1){
+		        System.out.print((char)(i));
+		    }
+		}
+	}
+}
 
 
+OP
 
+BBTLERR
+
+BR
+
+8 PRINTING THE COUNT OF THE OCCURENCE OF GHE SPECIFIC CHARACTER IN  A STRING
+
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String d =sc.nextLine();
+		int arr[]=new int [256];
+		for(char ch:d.toCharArray()){
+		    arr[ch]++;
+		}
+		for(int i=0;i<256;i++){
+		    if(arr[i]>0)
+		        System.out.println((char)(i)+" : "+ arr[i]);
+		}
+	}
+}
+
+OP
+
+BB
+B : 2
+
+9 TO CHECK IF THE STRING IS PALINDROME OR NOT
+
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String d =sc.nextLine();
+		String c="";
+		for(char ch:d.toCharArray()){
+		    c=ch+c;
+		}
+		if(d.equals(c)){
+		    System.out.println("true");
+		}
+		else{
+		    System.out.println("false");
+		}
+	}
+}
+
+OP
+
+heh
+
+true
 
 
 
