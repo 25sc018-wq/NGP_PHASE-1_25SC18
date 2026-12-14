@@ -1,0 +1,170 @@
+1 TO PRINT THE COUNT OF THE CHARECTER IN A STRING 
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String d =sc.nextLine();
+		int c=0;
+		for(char ch:d.toCharArray())
+	    c++;
+		
+		System.out.print(c);
+	}
+}
+
+OP
+
+HII
+3
+
+2 TO PRINT THE COUNT OF THE WORD OCCRING IN A STRING
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String d =sc.nextLine().trim();
+		int c=0;
+		for(char ch:d.toCharArray()){
+		if(ch==' '){
+	        c++;
+		}
+		}
+		c+=1;
+		System.out.print(c);
+	}
+}
+
+OP 
+
+_hi hello java
+
+3
+
+
+3 TO PRINT THE COUNT OF THE OCCURANCE OF THE VOWELS IN THE STRING 
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String d =sc.nextLine().trim();
+		int c=0;
+		for(char ch:d.toCharArray()){
+		if(ch=='a' || ch =='A'||ch=='e' || ch=='E' || ch=='i' || ch =='I' || ch =='o'|| ch=='O'||ch=='u'||ch=='U' ){
+	        c++;
+		}
+		}
+   System.out.print(c);
+	}
+}
+
+
+USING ONLY UPPER OR LOWER CASE USING THE BUILT IN FUNCTION
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String d =sc.nextLine().toUpperCase();
+		int c=0;
+		for(char ch:d.toCharArray()){
+		  //  ch+=32;
+		if( ch =='A'|| ch=='E' || ch =='I' || ch=='O'||ch=='U' ){
+	        c++;
+		}
+		}
+// 		c+=1;
+		System.out.print(c);
+	}
+}
+
+
+USING ONLY LOWER CASE MEANS USING :-toLowerCase()
+
+
+3 CONVERTING HE GIVEN STRING TO LOWER FORM UPPER
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String d =sc.nextLine();
+		int c=0;
+		for(char ch:d.toCharArray()){
+		    ch=(char)(ch+32);
+		System.out.print(ch);
+		}
+	}
+}
+
+4 CONVERTING THE LOWER TO UPPER AND UPPER TO LOWER USING ASCII VALUES AND CONVERTING THE TYPE AGAIN TO CHAR USING ch=(char)(ch+32)
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String d =sc.nextLine();
+		int c=0;
+		for(char ch:d.toCharArray()){
+		    if(ch>= 65 && ch<=90){
+		    ch=(char)(ch+32);
+		    }
+		    else if(ch>=97 && ch<=122){
+		        ch=(char)(ch-32);
+		    }
+		System.out.print(ch);
+		}
+	}
+}
+
+
+OP
+
+hi HELLo JavA
+
+HI 
+
+
+5 PRINTING THE STRING IN REVERSE ORDER
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String d =sc.nextLine();
+		String rev=" ";
+		for(char ch:d.toCharArray()){
+		  rev=ch+rev;
+		   }
+		System.out.print(rev);
+	}
+}
+
+
+OP
+
+HELLO
+OLLEH
+
+
+
+
+
+
+
+
+
+
+
+
