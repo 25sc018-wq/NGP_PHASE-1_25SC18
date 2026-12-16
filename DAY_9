@@ -167,9 +167,32 @@ OP
 Simple Intrest: 1000
 
 
+6 CALCULATING SQUARE AND CUBE FOR GIVEN NUMBER
+
+import java.util.*;
+public class Main
+{
+    int p=0;
+    public Main(int n){
+        this.p=n;
+    }
+    void display(){
+        System.out.println("SQUARE: "+(int)Math.pow(p,2)+"\nCUBE: "+(int)Math.pow(p,3));
+    }
+    public static void main(String[] args){
+        Scanner sc= new Scanner(System.in);
+        int n=sc.nextInt();
+        Main obj=new Main(n);
+        obj.display();
+    }
+}
 
 
+OP
 
+2
+SQUARE: 4
+CUBE: 8
 
 
 
