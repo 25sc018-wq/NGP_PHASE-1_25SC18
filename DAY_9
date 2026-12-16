@@ -195,8 +195,123 @@ SQUARE: 4
 CUBE: 8
 
 
+6
+=> method without argument and return type
 
 
+return type method name(no argument){
+
+		statements
+
+}
+
+main method{
+
+}
+====>>>perfect cube
+
+
+import java.util.*;
+
+public class Main {
+    static class perfect {
+        perfect() {
+            Scanner sc = new Scanner(System.in);
+            int n = sc.nextInt();
+            boolean isPerfect = false;
+
+            if (n >= 0) {
+                for (int i = 1; i * i * i<= n; i++) {
+                    if (i * i * i == n) {
+                        System.out.println("Perfect cube");
+                        isPerfect = true;
+                        break;
+                    }
+                }
+            }
+
+            if (!isPerfect) {
+                System.out.println("Not a perfect cube");
+            }
+        }
+    }
+
+    public static void main(String[] args) {
+        new perfect();
+    }
+}
+perfect square
+
+
+import java.util.*;
+
+public class Main {
+    static class perfect {
+        perfect() {
+            Scanner sc = new Scanner(System.in);
+            int n = sc.nextInt();
+            boolean isPerfect = false;
+
+            if (n >= 0) {
+                for (int i = 1; i * i <= n; i++) {
+                    if (i * i == n) {
+                        System.out.println("Perfect square");
+                        isPerfect = true;
+                        break;
+                    }
+                }
+            }
+
+            if (!isPerfect) {
+                System.out.println("Not a perfect square");
+            }
+        }
+    }
+
+    public static void main(String[] args) {
+        new perfect();
+    }
+}
+
+=> method with argumentand no return type
+
+return type methodname(){
+
+statements
+
+}
+
+main method{
+method name(parameter)
+}
+
+=>method with no argument and return type
+
+returntype method name(no argument){
+
+statement
+return cariable name
+
+}
+
+main method{
+data type varname=methodname;
+}
+
+
+=> method with argument and return type
+
+return type methodname(data type var name){
+
+
+set of statements
+
+return var;
+
+}
+main method{
+data type var name=method name(parameter)
+}
 
 
 
