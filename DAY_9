@@ -94,6 +94,53 @@ Hello World
 55  hii			//the output is changed becuse the copy constructor updated the value of the given input
 
 
+4 Calculate Area of Rectangle
+Question: Initialize length and breadth using a constructor and calculate the area.
+
+
+import java.util.*;
+public class Main
+{
+    int length=0;
+    int breadth=0;
+    public Main(int n,int m){
+        this.length=n;
+        this.breadth=m;
+    }
+    void display(){
+        System.out.println("Area: "+(length*breadth));
+    }
+    public static void main(String[] args){
+        Scanner sc= new Scanner(System.in);
+        int n=sc.nextInt();
+        int m=sc.nextInt();
+        Main obj=new Main(n,m);
+        obj.display();
+    }
+}
+
+op
+
+2
+2
+
+Area: 4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
