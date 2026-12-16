@@ -1,0 +1,77 @@
+1 DEFAULT CONSTRUCTOR
+
+public class Main
+{
+    int rollno;
+    String name;
+    public Main(){
+        System.out.println("constructor executed"+"   "+name+rollno);
+    }
+	public static void main(String[] args) {
+	    Main obj  = new  Main();
+	    
+		System.out.println("Hello World");
+	}
+}
+
+
+OP
+
+constructor executed     null0
+Hello World
+
+
+2 PARAMETERIZED CONSTRUCTOR
+
+import java.util.*;
+public class Main
+{
+    int rollno;
+    String name;
+    public Main(int n,String m){
+        this.rollno=n;
+        this.name=m;
+        System.out.println("constructor executed"+"   "+name+"   "+rollno);
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int n=sc.nextInt();
+	    String m=sc.next();
+	    Main obj  = new  Main(n,m);
+	    
+		System.out.println("Hello World");
+	}
+}
+
+
+OP
+
+56 
+HII
+
+constructor executed     HII 56
+Hello World
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
