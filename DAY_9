@@ -128,9 +128,43 @@ Area: 4
 
 
 
+5 Calculate Simple Interest
+Question: Initialize principal, rate and time using a constructor.
 
 
+import java.util.*;
+public class Main
+{
+    int p=0;
+    int r=0;
+    int t=0;
+    public Main(int n,int m,int g){
+        this.p=n;
+        this.r=m;
+        this.t=g;
+    }
+    void display(){
+        System.out.println("Simple Intrest: "+(r*p*t)/100);
+    }
+    public static void main(String[] args){
+        Scanner sc= new Scanner(System.in);
+        int n=sc.nextInt();
+        int m=sc.nextInt();
+        int g=sc.nextInt();
+        Main obj=new Main(n,m,g);
+        obj.display();
+    }
+}
 
+
+OP 
+
+
+10000
+5
+2
+
+Simple Intrest: 1000
 
 
 
