@@ -22,3 +22,342 @@ public class Main
 
 OP
 silver
+
+2 MULTILEVEL
+
+class grandfather{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("diamond");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		grandfather g=new grandfather();
+		father f=new father();
+		son s = new son();
+		s.gen1();
+		s.gen2();
+		s.gen3();
+		f.gen3();--------------->Main.java:25: error: cannot find symbol
+		f.gen3();
+		 ^
+ 								 symbol:   method gen3()
+									  location: variable f of type father
+								Main.java:26: error: cannot find symbol
+											g.gen3();
+											 ^
+ 										 symbol:   method gen3()
+  								location: variable g of type grandfather
+											2 errors
+											 |
+		g.gen3();----------------------------
+	}
+}
+
+OP
+
+silver
+gold
+diamond
+
+
+3 HIERARICHAL
+
+class father{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class son extends father{
+    void gen31(){
+        System.out.println("diamond");
+    }
+}
+class daughter extends father{
+    void gen32(){
+        System.out.println("platinum");
+    }
+}
+
+public class Main
+{
+	public static void main(String[] args) {
+		father f=new father();
+		son s = new son();
+		daughter d=new daughter();
+		d.gen2();
+		d.gen32();
+	}
+}
+
+
+OP
+
+gold
+platinum
+
+
+4 HYBRID INHERITANCE 
+
+MUTILEVEL AND SINGLE INHERITANCE
+
+class grandfather{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class mother extends father{
+    void gen21(){
+        System.out.println("money");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("diamond");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		grandfather g=new grandfather();
+		father f=new father();
+		mother m=new mother();
+		son s = new son();
+		s.gen1();
+	}
+}
+
+
+OP 
+
+____________________________________________________
+
+if s.gen21()
+
+we will get
+
+Main.java:28: error: cannot find symbol
+		s.gen21();
+		 ^
+  symbol:   method gen21()
+  location: variable s of type son
+1 error
+_____________________________________________________
+if we use m.gen1()
+
+op will be
+
+silver 
+
+_______________________________________________________
+
+amd output for the give code 
+is
+
+silver
+
+________________________________________________________
+
+
+5 USING FINAL KEYWORD IN CLASS
+
+final class grandfather{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class mother extends father{
+    void gen21(){
+        System.out.println("money");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("diamond");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		grandfather g=new grandfather();
+		father f = new father();
+		mother m = new mother();
+		son s = new son();
+// 		s.gen21();
+		s.gen1();
+	}
+}
+ THE OP WILL BE
+
+
+Main.java:6: error: cannot inherit from final grandfather
+class father extends grandfather{
+                     ^
+1 error
+
+
+6 USING FINAL KEYWORD IN VARIABLE
+
+public class Main
+{
+	public static void main(String[] args) {
+		final int a=10;
+		a=20;
+	}
+}
+
+
+OP WILL BE
+
+Main.java:29: error: cannot assign a value to final variable a
+		a=20;
+		^
+1 error
+
+6 USING FINAL KEYWORD IN METHOD
+
+
+class grandfather{
+    final void gen1(){
+        int a=10;
+        System.out.println("silver"+a);
+    }
+}
+class father extends grandfather{
+    void gen1(){
+        System.out.println("gold");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		grandfather g=new grandfather();
+		father f = new father();
+		g.gen1();
+	}
+}
+
+
+OP WILL BE
+
+Main.java:8: error: gen1() in father cannot override gen1() in grandfather
+    void gen1(){
+         ^
+  overridden method is final
+1 error
+
+
+
+7 Bank Account Management Using Encapsulation in Java
+Write a Java program to create a class called BankAccount using encapsulation.
+
+The class should contain the following:
+
+1. Declare two private variables:
+- accountHolder – to store the account holder's name.
+- balance – to store the account balance.
+2. Create a constructor to initialize the account holder's name and initial balance.
+
+3. Create getter methods:
+- getAccountHolder() – returns the account holder's name.
+- getBalance() – returns the current balance.
+4. Create a deposit() method:
+- If the deposit amount is greater than 0, add it to the balance.
+- Otherwise, display an invalid deposit message.
+5. Create a withdraw() method:
+- If the withdrawal amount is greater than 0 and less than or equal to the balance, deduct it from the balance.
+- Otherwise, display an insufficient balance or invalid amount message.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
