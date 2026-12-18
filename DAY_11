@@ -186,13 +186,40 @@ OP
 
 Enter total number of subjects: 4 2
 Enter name of the student: KIA
-Enter the register Number : kkkaacadad          710724 5
+Enter the register Number : 710725
 Enter mark 1: 85
 Enter mark 2: 80
 Student Nmae: KIA Register Number: 710725 TotalMarks: 165
 
 
+5 METHOD OVERRIDING 
 
+import java.util.*;
+
+class Payment {
+    
+	void pay() {
+		System.out.println("payment should be processed by the bank");
+	}
+}
+class gpay extends Payment{
+    
+	void pay() {
+	    System.out.println("pin is required");
+	}
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Payment p=new gpay();
+		p.pay();
+	}
+
+}
+
+OP
+
+pin is required
 
 
 
