@@ -364,6 +364,63 @@ car
 Car starts with push-button ignition.
 
 
+8:-
+USING INTERFACE
+
+import java.util.*;
+
+interface camera{
+    void photo();
+
+}
+
+interface music{
+    void playsong();
+}
+class video implements camera,music{
+    public void photo(){
+        System.out.println("photo");
+    }
+    public void playsong(){
+        System.out.println("songs");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        video obj=new video();
+        obj.photo();
+        obj.playsong();
+    }
+}
+
+OP
+
+photo 
+song
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
