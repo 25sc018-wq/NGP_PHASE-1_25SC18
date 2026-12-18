@@ -316,7 +316,50 @@ Area of the circle: 12.56
 Area of the triangle: 2
 Area of the rectangle: 4
 
+ABSTRACT CLASS
 
+PROGRAM
+
+import java.util.*;
+
+abstract class Vehicle {
+    abstract void start();
+
+}
+
+class Car extends Vehicle {
+    void start() {
+        System.out.println("Car starts with push-button ignition.");
+    }
+}
+
+class Bike extends Vehicle {
+    void start() {
+        System.out.println("Bike starts with self-start or kick.");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter vehicle (car/bike): ");
+        String choice = sc.next().toLowerCase();
+
+        Vehicle v; // Abstract superclass reference
+        if (choice.equals("car")) {
+            v = new Car();
+        } else {
+            v = new Bike();
+        }
+
+        v.start();
+    }
+}
+
+OP
+
+car
+Car starts with push-button ignition.
 
 
 
