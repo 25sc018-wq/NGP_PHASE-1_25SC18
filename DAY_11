@@ -1,0 +1,110 @@
+1 POLYMORPHISM 
+
+COMPILR TIME POLYMORPHIM
+
+import java.util.*;
+public class Main
+{
+    void add(int a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,int b,int c){
+        System.out.println(a+b+c);
+    }
+	public static void main(String[] args) {
+	    
+	    Main obj= new Main();
+	    Scanner sc= new Scanner(System.in);
+	    int a=sc.nextInt();
+	    int b=sc.nextInt();
+	    int c= sc.nextInt();
+	    obj.add(a,b);
+	    obj.add(a,b,c);
+	}
+}
+
+OP
+1 2 3
+3
+6
+
+2 DIFFERENT TYPES OF PARAMETERS IN METHOD OVERLOADING
+
+
+import java.util.*;
+public class Main
+{
+    void add(float a,int b){
+        System.out.println(a+b);
+    }
+    void add(float a,int b,double c){
+        System.out.println(a+b+c);
+    }
+	public static void main(String[] args) {
+	    
+	    Main obj= new Main();
+	    Scanner sc= new Scanner(System.in);
+	   // float a=sc.nextInt();
+	   // int  b=sc.nextInt();
+	   // double c= sc.nextInt();
+	    obj.add(20.0f,5);
+	    obj.add(2.0f,2,3.55d);
+	}
+}
+
+
+OP
+
+25.0
+7.55
+
+
+3 DIFFERENT ORDERS OF PARAMETERS
+
+import java.util.*;
+public class Main
+{
+    void add(float a,int b,int c){
+        System.out.println(a+b+c);
+    }
+    void add(int a,int b,double c){
+        System.out.println(a+b+c);
+    }
+	public static void main(String[] args) {
+	    
+	    Main obj= new Main();
+	    Scanner sc= new Scanner(System.in);
+	   // float a=sc.nextInt();
+	   // int  b=sc.nextInt();
+	   // double c= sc.nextInt();
+	    obj.add(2,5,3.55d);
+	    obj.add(2.0f,2,35);
+	}
+}
+
+OP
+
+10.55
+39.0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
