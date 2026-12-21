@@ -258,6 +258,8 @@ false
 0
 4
 
+10.
+
 LINKED LIST FUNCTIONS:-
 
 
@@ -593,106 +595,214 @@ OUTPUT
 true
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+11.
+
+A college wants to develop a simple Student Marks Management System using Java ArrayList.
+The application should collect marks from students and calculate their total and average marks.
+Problem Statement
+Create a Java program using a class called Student.
+Sample Input
+Enter 5 subject marks:
+
+80
+90
+75
+60
+85
+
+
+Expected Output
+Student Marks:
+
+80
+90
+75
+60
+85
+
+Total Marks: 390
+Average Marks: 78.0
+
+
+PROGRAM
+
+
+import java.util.*;
+class Student{
+    void display(){
+        Scanner sc=new Scanner(System.in);
+        ArrayList n = new ArrayList();
+        System.out.println("Enter 5 subjects marks: ");
+        System.out.println();
+        for(int i=0;i<5;i++)
+        n.add(sc.nextInt());
+        int total=0;
+        System.out.println();
+        System.out.println("Marks of the student:");
+        System.out.println();
+        for(int i=0;i<5;i++){
+            System.out.println(n.get(i));
+            total=total+(int)n.get(i);
+        }
+        System.out.println();
+        System.out.println("Total Marks: "+total);
+        float avg=total/5;
+        System.out.println("Average: "+avg);
+        
+        
+    }
+}
+
+class Main{
+	public static void main(String[] args){
+    	Student s=new Student();
+    	s.display();
+    
+	}
+    
+}
+
+
+OP
+
+Enter 5 subjects marks: 
+
+80 
+75
+95
+60
+75
+
+Marks of the student:
+80
+75
+95
+60
+75
+
+Total Marks: 385
+Average: 77.0
+
+
+12.
+
+Scenario: Supermarket Billing System
+A supermarket wants to develop a Java application to calculate customers' shopping bills. The application should collect the prices of 5 products and calculate the total amount, discount and final bill.
+Problem Statement
+Create a Java program using a class called Shopping.
+6. Calculate the discount based on the following conditions:
+Total purchase amount	Discount
+Below ₹1,000	        No discount
+₹1,000 – ₹2,999	          10%
+₹3,000 – ₹4,999	          15%
+₹5,000 and above	  20%
+Sample Input
+Enter 5 product prices:
+
+500
+1200
+800
+1500
+1000
+
+
+Expected Output
+Product Prices:
+
+500
+1200
+800
+1500
+1000
+
+Total Amount: Rs. 5000
+
+Discount: 20%
+
+Discount Amount: Rs. 1000
+
+Final Bill Amount: Rs. 4000
+
+
+PROGRAM
+
+import java.util.*;
+class Shopping{
+    void display(){
+        Scanner sc=new Scanner(System.in);
+        ArrayList n = new ArrayList();
+        System.out.println("Enter 5 Product prices: ");
+        System.out.println();
+        for(int i=0;i<5;i++)
+        n.add(sc.nextInt());
+        int total=0;
+        System.out.println();
+        System.out.println("Product prices:");
+        System.out.println();
+        double discount =0;
+        for(int i=0;i<5;i++){
+            System.out.println(n.get(i));
+            total=total+(int)n.get(i);
+        }
+        System.out.println();
+        System.out.println("Total Amount: "+total);
+        if(total<1000){
+            System.out.println("No Discount");
+        }
+        else if(total>1000 && total<=2999){
+            System.out.println("Discount: 10%");
+            discount=total*0.10;
+            System.out.println();
+            System.out.println("Discounted Amount: "+(total-(int)discount));
+        }
+        else if(total>3000 && total<4999 ){
+            System.out.println("Discount: 15%");
+            discount=total*0.15;
+            System.out.println();
+            System.out.println("Discounted Amount: "+(total-(int)discount));
+        }
+        else{
+            System.out.println("Discount: 20%");
+            discount=total*0.20;
+            System.out.println();
+            System.out.println("Discounted Amount: "+(total-(int)discount));
+        }
+        
+    }
+}
+class Main{
+	public static void main(String[] args){
+    	Shopping s=new Shopping();
+    	s.display();
+    
+	}   
+}
+
+
+OP
+
+
+Enter 5 Product prices: 
+
+500
+1200
+1500
+800
+1000
+
+Product prices:
+
+500
+1200
+1500
+800
+1000
+
+Total Amount: 5000
+
+Discount: 20%
+
+Discounted Amount: 4000
 
 
 
