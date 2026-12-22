@@ -715,7 +715,36 @@ Returns the set in reverse order: [2]
 Returns a view of elements within the specified range. The starting value is included and the ending value is excluded by default: [2]
 
 
+GETTING THE INPUT IN AN ARRAY AND PUSHING IT INTO THE TREE SET AND PRINTING AGAIN WITHUT SQUARE BRACKET
 
+
+import java.util.*;
+public class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int [] arr = new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+        }
+        TreeSet <Integer> a=new TreeSet<Integer>();
+        for(int i:arr){
+            a.add(i);
+        }
+        System.out.println(a);
+        for(int i:a){
+            System.out.print(i+" ");
+        }
+    } 
+}
+
+
+OP
+
+5
+1 1 2 3 4 
+[1, 2, 3, 4]
+1 2 3 4 
 
 
 
