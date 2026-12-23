@@ -97,6 +97,35 @@ public class Main
 
 
 OP
+5
+Fibonacci Series: 5
+
+5.MULTIPLYING THE DIGIT IN A GIVEN NUMBER:-
+
+import java.util.*;
+public class Main
+{
+	static int  display(int n) 
+	{
+		if(n==0) 
+		{
+		    return  1;
+		}
+		int res=display(n/10);
+		return(res*(n%10));
+	}
+	public static void main(String[] args) 
+	{
+		Scanner sc=new Scanner(System.in);
+		System.out.println(display(3345));
+	}
+}
+
+OP
+
+180
+
+
 
 
 5
