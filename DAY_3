@@ -12,6 +12,7 @@ public class Main
 		int m = sc.nextInt();
 		if(h>=0 && m>=0 && s>= 00 && h<=23 && m<=59 && s<=59){
 		    System.out.println(h + " " + m + " " + s + " VAILD");
+			
 		}
 		else{
 		    System.out.println("INVALID");
