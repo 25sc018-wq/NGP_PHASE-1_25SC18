@@ -4,7 +4,7 @@ HASHSET:-
 
 1. add()
 Adds an element to the HashSet. Duplicate elements are not allowed.
-HashSet<Integer> hs = new HashSet<>();
+HashSet<Integer> hs = new HashSet<>(); 
 hs.add(10);
 hs.add(20);
 hs.add(30);
