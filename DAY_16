@@ -112,7 +112,7 @@ OP
 10
 
 
-3.COUNTING THE ODD ELEMENTS IN THE LINKED LIST:-
+3.COUNTING THE ODD AND EVEN ELEMENTS IN THE LINKED LIST:-
 
 
 import java.util.*;
@@ -140,6 +140,7 @@ class Main{
     void display(){
         Node temp=head;
         int c=0;
+        int g=0;
         if(temp==null){
             System.out.print("LinkedList is empty.");
         }
@@ -147,9 +148,12 @@ class Main{
             if(temp.data%2!=0){
                 c++;
             }
+            else{
+                g++;
+            }
             temp=temp.next;
         }
-        System.out.print("ODD COUNT: "+c);
+        System.out.print("ODD COUNT: "+c+"\nEVEN COUNT: "+g);
         
     }
     public static void main (String[] args) {
@@ -168,4 +172,64 @@ OP
 
 1 2 3 4 5 -1
 ODD COUNT: 3
+EVEN COUNT: 2
+
+
+
+4.FINDING THE MAXIMUM ELEMENT IN THE LINKED LIST:-
+
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void display(){
+        Node temp=head;
+        int j=0;
+        if(temp==null){
+            System.out.print("LinkedList is empty.");
+        }
+        j=temp.data;
+        while(temp!=null){
+            if(j<temp.data){
+                j=temp.data;
+            }
+            temp=temp.next;
+        }
+        System.out.print("MAXIMUM ELEMENT IN GIVEN LINKED LIST: "+j);
+        
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        m.display();
+    }
+}
+
+OP
+
+1 8 2 9 6 -1
+MAXIMUM ELEMENT IN GIVEN LINKED LIST: 9
 
