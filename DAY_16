@@ -20,7 +20,7 @@ public class Main
             tail=n;
         }
         else{
-            tail.next=n;
+            tail.next=n; 
             tail=n;
         }
     }
