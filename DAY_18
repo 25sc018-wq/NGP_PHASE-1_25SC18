@@ -315,7 +315,7 @@ class Main{
                     valid=false;
                     return;
                 }
-                char t = pop();
+                char t = pop(); 
                 if((ch==')' && t!='(') || (ch== '}' && t!='{') || (ch==']' && t!='[')){
                     valid =false;
                     break;
