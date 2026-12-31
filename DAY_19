@@ -38,3 +38,127 @@ OP
 
 ghost
 tsohg
+
+
+2.IMPLEMENTING QUEUE USING 2 STACK:-
+
+import java.util.*;
+class Queue{
+    Stack <Integer> s= new Stack<Integer>();
+    Stack <Integer> s1= new Stack<Integer>();
+    void push(int d){
+        s.push(d);
+    }
+    int pop(){
+        if(s1.isEmpty()){
+            while(!s.isEmpty()){
+                s1.push(s.pop());
+            }
+        }
+        return s1.pop();
+    }
+    int peek(){
+        if(s1.isEmpty()){
+            while(!s.isEmpty()){
+                s1.push(s.pop());
+            }
+        }
+        return s1.peek();
+    }
+    boolean empty(){
+        return s.isEmpty() && s1.isEmpty();
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		Queue q=new Queue();
+	    while(true){
+	        System.out.println("1.push");
+	        System.out.println("2.pop");
+	        System.out.println("3.peek");
+	        System.out.println("4.Empty");
+	        System.out.println("5.exit");
+	        int n=sc.nextInt();
+	        switch(n){
+	            case 1:
+	                int d=sc.nextInt();
+	                q.push(d);
+	                break;
+	           case 2:
+	               q.pop();
+	               break;
+	           case 3:
+	               System.out.println(q.peek());
+	               break;
+	           case 4:
+	               System.out.println(q.empty());
+	               break;
+	           case 5:
+	               return;
+	           default:
+	           System.out.println("Enter correct choice:-");
+	        }
+	    }
+	    
+		
+	}
+}
+
+OP
+
+1.push
+2.pop
+3.peek
+4.Empty
+5.exit
+1
+25
+1.push
+2.pop
+3.peek
+4.Empty
+5.exit
+2
+1.push
+2.pop
+3.peek
+4.Empty
+5.exit
+1
+25
+1.push
+2.pop
+3.peek
+4.Empty
+5.exit
+1
+52
+1.push
+2.pop
+3.peek
+4.Empty
+5.exit
+1
+58
+1.push
+2.pop
+3.peek
+4.Empty
+5.exit
+3
+25
+1.push
+2.pop
+3.peek
+4.Empty
+5.exit
+5 4
+false
+1.push
+2.pop
+3.peek
+4.Empty
+5.exit
+5
